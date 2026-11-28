@@ -12,11 +12,10 @@
   <meta name="color-scheme" content="dark">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Vaultlink">
   <link rel="canonical" href="https://vaultlink-fmyy.onrender.com/">
-  <link rel="manifest" href="manifest.webmanifest">
   <link rel="manifest" href="/manifest.json">
-  <meta name="theme-color" content="#000000">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Vaultlink">
@@ -385,6 +384,16 @@
     </div>
   </footer>
 
+    </footer>
+
   <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/pwabuilder-sw.js')
+          .catch((err) => console.error('Service worker registration failed:', err));
+      });
+    }
+  </script>
 </body>
 </html>
