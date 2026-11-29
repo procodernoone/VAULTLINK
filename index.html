@@ -347,11 +347,16 @@
 
   </main>
 
-  <div id="scanner" class="scanner" role="dialog" aria-modal="true" aria-labelledby="scanner-title" hidden>
+    <div id="scanner" class="scanner" role="dialog" aria-modal="true" aria-labelledby="scanner-title" hidden>
     <div class="scanner-box">
       <div class="scanner-head">
         <p id="scanner-title" class="scanner-title">Scan QR code</p>
         <button id="scanner-close" class="btn btn-ghost" type="button">Close</button>
+      </div>
+      <div class="scanner-view">
+        <video id="scanner-video" playsinline muted></video>
+        <div class="scanner-frame"></div>
+        <p id="scanner-overlay" class="scanner-overlay" hidden></p>
       </div>
       <p id="scanner-status" class="hint"></p>
       <div class="scanner-actions">
@@ -383,8 +388,6 @@
       </div>
     </div>
   </footer>
-
-    </footer>
 
   <script src="app.js"></script>
   <script>
